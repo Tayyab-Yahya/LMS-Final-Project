@@ -1,6 +1,6 @@
-# 🎓 EduLearn LMS — Full Stack MERN Application
+# 🎓 BrainBridge LMS — Full Stack MERN Application
 
-> **Final Project | Course: MERN Stack Web Development | Total Marks: 100**
+> **Final Project | Course: MERN Stack Web Development**
 
 A complete, production-ready **Learning Management System** built with the MERN stack demonstrating real-world industry standards.
 
@@ -8,7 +8,7 @@ A complete, production-ready **Learning Management System** built with the MERN 
 
 ## 📋 Project Overview
 
-EduLearn LMS is a full-featured web application that supports three user roles — **Student**, **Instructor**, and **Admin** — each with dedicated dashboards and role-based access control. The system allows students to browse and enroll in courses, instructors to create and manage course content, and admins to oversee the entire platform.
+BrainBridge LMS is a full-featured web application that supports three user roles — **Student**, **Instructor**, and **Admin** — each with dedicated dashboards and role-based access control. The system allows students to browse and enroll in courses, instructors to create and manage course content, and admins to oversee the entire platform.
 
 ---
 
@@ -132,8 +132,8 @@ PUT    /api/enrollments/:id/progress Update lesson progress      [Student]
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/lms-project.git
-cd lms-project
+git clone https://github.com/YOUR_USERNAME/LMS-Final-Project
+cd LMS-Final-Project
 ```
 
 ### 2. Backend Setup
@@ -198,16 +198,16 @@ After running `node seed.js`:
 
 | Role | Email | Password |
 |---|---|---|
-| 👑 Admin | admin@lms.com | admin123 |
-| 👨‍🏫 Instructor | instructor@lms.com | inst123 |
-| 👨‍🎓 Student | student@lms.com | student123 |
+| 👑 Admin | admin@brainbridge.com | password123 |
+| 👨‍🏫 Instructor | inst@brainbridge.com | password123 |
+| 👨‍🎓 Student | student@brainbridge.com | password123 |
 
 ---
 
 ## 📂 Project Structure
 
 ```
-lms-project/
+LMS-Final-Project/
 ├── backend/
 │   ├── config/
 │   │   └── db.js
@@ -272,24 +272,6 @@ lms-project/
     ├── .gitignore
     └── package.json
 ```
-
----
-
-## 📊 Marking Scheme Coverage
-
-| Criteria | Marks | Implementation |
-|---|---|---|
-| UI/UX Design | 15 | Bootstrap 5 + React Bootstrap, gradient hero, responsive layout, card hover effects |
-| React Implementation | 15 | Functional components, hooks (useState, useEffect), Context API, React Router v6 |
-| Backend API Development | 20 | RESTful Express API, all required endpoints, error handling, Morgan logging |
-| Database Design | 15 | Mongoose models (User, Course, Enrollment) with relationships, validation, timestamps |
-| Authentication & Security | 15 | Bcrypt password hashing, JWT tokens, protected middleware, no hard-coded secrets |
-| Role-Based Functionality | 10 | 3 roles (Admin/Instructor/Student), role guards on frontend & backend |
-| Code Quality & Structure | 5 | MVC pattern, separated concerns (controllers/routes/middleware), consistent naming |
-| Deployment & Testing | 5 | Seed script, demo credentials, README with full setup instructions |
-| **Total** | **100** | ✅ |
-
----
 
 ## ❌ Important Instructions Compliance
 
